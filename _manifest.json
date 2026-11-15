@@ -1,5 +1,5 @@
 {
- "version": 1794667989,
+ "version": 1794776345,
  "files": {
   "_barmitzva.json": "1e52011ed0aa24ba",
   "_calendar.json": "47acfd13acaa87d2",
@@ -13,14 +13,22 @@
   "_torah.json": "0d5e13caf095ba9a",
   "_values.json": "95d1adccef33633c",
   "bereshit.json": "7a143df49be5c490",
+  "beshalach.json": "1ce3bcddd5d306ad",
+  "bo.json": "17e385ac32e242bc",
   "chayei-sara.json": "8f8fe4c21fdc877e",
   "lekh-lekha.json": "f4e427e0d8e4fd7c",
   "miketz.json": "f5f02338815073b9",
+  "mishpatim.json": "60f5078d5e9de8a1",
   "noach.json": "2027ef240897e471",
+  "shemot.json": "6ba2c52c1c4fcf62",
   "toldot.json": "727104cda6473e26",
+  "vaera.json": "5d34eacd81bf472c",
+  "vayechi.json": "6d69cb754346414f",
   "vayera.json": "f4ab36874f109140",
   "vayeshev.json": "e13865e915ab7ac3",
   "vayetzei.json": "1c4e7f69abb72494",
-  "vayishlach.json": "5d4839520745d5ea"
+  "vayigash.json": "3bf8b053ef5baa17",
+  "vayishlach.json": "5d4839520745d5ea",
+  "yitro.json": "6bbad86fa3340fb8"
  }
 }
