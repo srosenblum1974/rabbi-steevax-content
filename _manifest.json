@@ -1,5 +1,5 @@
 {
- "version": 1794817533,
+ "version": 1794823873,
  "files": {
   "_barmitzva.json": "1e52011ed0aa24ba",
   "_calendar.json": "47acfd13acaa87d2",
@@ -21,6 +21,7 @@
   "chukat.json": "d61fb516be7db3ab",
   "devarim.json": "bc62e382aa3dcc93",
   "eikev.json": "ebafb55a476d03ec",
+  "haazinu.json": "6cc735ebde4a6535",
   "ki-tavo.json": "579b1f12f3642678",
   "ki-teitzei.json": "282cc81613b9801a",
   "ki-tisa.json": "fc7270208ac557b4",
@@ -31,6 +32,7 @@
   "miketz.json": "f5f02338815073b9",
   "mishpatim.json": "60f5078d5e9de8a1",
   "nasso.json": "ec8edeecb587b811",
+  "nitzavim.json": "d4d96eb95781339e",
   "noach.json": "2027ef240897e471",
   "pekudei.json": "11bee5580b410fd8",
   "pinchas.json": "765fdfe210919c02",
@@ -47,12 +49,14 @@
   "vaetchanan.json": "fc54c0138f2e2741",
   "vayakhel.json": "46ec1551f57aac03",
   "vayechi.json": "6d69cb754346414f",
+  "vayeilech.json": "8a6b791ea3e2b5c6",
   "vayera.json": "f4ab36874f109140",
   "vayeshev.json": "e13865e915ab7ac3",
   "vayetzei.json": "6c4daf1a655966c8",
   "vayigash.json": "3bf8b053ef5baa17",
   "vayikra.json": "e6e042a52cb50b3e",
   "vayishlach.json": "5d4839520745d5ea",
+  "vzot-haberachah.json": "3dc33bf63b217834",
   "yitro.json": "6bbad86fa3340fb8"
  }
 }
