@@ -9,6 +9,7 @@
    "en": "On waking",
    "ids": [
     "mode-ani",
+    "lael-baroukh",
     "chema",
     "adon-olam"
    ]
@@ -289,6 +290,514 @@
     {
      "style": "Reggae",
      "url": "https://podcast.rosenblum.ai/album/chansons/mode-ani_reggae.mp3",
+     "source": "elevenlabs"
+    }
+   ]
+  },
+  {
+   "name": "LaEl Baroukh",
+   "he": "לָאֵל בָּרוּךְ",
+   "ic": "🎶",
+   "when": [
+    "Office du matin",
+    "Texte complet",
+    "Juste avant le Chéma"
+   ],
+   "dur": "11 lignes · 1 min",
+   "origin": "<b>La fin de « Yotser Or », la première bénédiction avant le Chéma du matin.</b> Le Talmud discute déjà ses premiers mots, « qui forme la lumière et crée l’obscurité » (Berakhot 11b). Ce passage vient juste après la Kédoucha des anges. Le rite séfarade passe du verset à la conclusion ; le rite ashkénaze ajoute « Or ’hadach », une lumière nouvelle sur Sion.",
+   "why": "L’idée centrale : la Création n’est pas un événement ancien, elle est refaite chaque jour. Le texte assume aussi une tension : le même Dieu est « maître des guerres » et « sème la justice », « redoutable » et « crée les guérisons ». Pourquoi pas « Or ’hadach » chez les Séfarades ? Pour Rachi, la bénédiction porte sur la lumière de chaque matin, pas sur celle des temps futurs ; le Roch répond que c’est la même lumière, celle des six jours (Tour, Ora’h ’Hayim 59).",
+   "parts": [
+    {
+     "at": 0,
+     "t": "Le chant des anges",
+     "n": "« Ils » : les anges, qui viennent de dire la Kédoucha."
+    },
+    {
+     "at": 3,
+     "t": "Huit titres",
+     "n": "Quatre paires, de la guerre à la guérison."
+    },
+    {
+     "at": 8,
+     "t": "Chaque jour",
+     "n": "La Création recommence ; la preuve par le Psaume 136:7."
+    },
+    {
+     "at": 10,
+     "t": "La conclusion",
+     "n": "Rite séfarade : sans « Or ’hadach »."
+    }
+   ],
+   "lines": [
+    {
+     "w": [
+      [
+       "לָאֵל",
+       "laÉl"
+      ],
+      [
+       "בָּרוּךְ",
+       "baroukh"
+      ],
+      [
+       "נְעִימוֹת",
+       "né’imot"
+      ],
+      [
+       "יִתֵּנוּ",
+       "yiténou"
+      ]
+     ],
+     "fr": "Au Dieu béni, ils offrent de douces mélodies ;"
+    },
+    {
+     "w": [
+      [
+       "לַמֶּלֶךְ",
+       "lamélekh"
+      ],
+      [
+       "אֵל",
+       "Él"
+      ],
+      [
+       "חַי",
+       "’haï"
+      ],
+      [
+       "וְקַיָּם",
+       "vékayam"
+      ]
+     ],
+     "fr": "au Roi, Dieu vivant et éternel,"
+    },
+    {
+     "w": [
+      [
+       "זְמִירוֹת",
+       "zémirot"
+      ],
+      [
+       "יֹאמְרוּ",
+       "yomérou"
+      ],
+      [
+       "וְתִשְׁבָּחוֹת",
+       "vétichba’hot"
+      ],
+      [
+       "יַשְׁמִיעוּ",
+       "yachmi’ou"
+      ]
+     ],
+     "fr": "ils disent des chants et font entendre des louanges."
+    },
+    {
+     "w": [
+      [
+       "כִּי",
+       "ki"
+      ],
+      [
+       "הוּא",
+       "hou"
+      ],
+      [
+       "לְבַדּוֹ",
+       "lévado"
+      ],
+      [
+       "מָרוֹם",
+       "marom"
+      ],
+      [
+       "וְקָדוֹשׁ",
+       "vékadoch"
+      ]
+     ],
+     "fr": "Car lui seul est élevé et saint :"
+    },
+    {
+     "w": [
+      [
+       "פּוֹעֵל",
+       "po’el"
+      ],
+      [
+       "גְּבוּרוֹת",
+       "guévourot"
+      ],
+      [
+       "עוֹשֶׂה",
+       "’ossé"
+      ],
+      [
+       "חֲדָשׁוֹת",
+       "’hadachot"
+      ]
+     ],
+     "fr": "il accomplit des prouesses, il fait du nouveau,"
+    },
+    {
+     "w": [
+      [
+       "בַּעַל",
+       "ba’al"
+      ],
+      [
+       "מִלְחָמוֹת",
+       "mil’hamot"
+      ],
+      [
+       "זוֹרֵעַ",
+       "zoréa’"
+      ],
+      [
+       "צְדָקוֹת",
+       "tsédakot"
+      ]
+     ],
+     "fr": "maître des guerres, il sème la justice,"
+    },
+    {
+     "w": [
+      [
+       "מַצְמִיחַ",
+       "matsmia’h"
+      ],
+      [
+       "יְשׁוּעוֹת",
+       "yéchou’ot"
+      ],
+      [
+       "בּוֹרֵא",
+       "boré"
+      ],
+      [
+       "רְפוּאוֹת",
+       "réfouot"
+      ]
+     ],
+     "fr": "il fait germer les délivrances, il crée les guérisons,"
+    },
+    {
+     "w": [
+      [
+       "נוֹרָא",
+       "nora"
+      ],
+      [
+       "תְהִלּוֹת",
+       "téhilot"
+      ],
+      [
+       "אֲדוֹן",
+       "adon"
+      ],
+      [
+       "הַנִּפְלָאוֹת",
+       "haniflaot"
+      ]
+     ],
+     "fr": "redoutable en louanges, maître des merveilles."
+    },
+    {
+     "w": [
+      [
+       "הַמְחַדֵּשׁ",
+       "hamé’hadèch"
+      ],
+      [
+       "בְּטוּבוֹ",
+       "bétouvo"
+      ],
+      [
+       "בְּכָל",
+       "békhol"
+      ],
+      [
+       "יוֹם",
+       "yom"
+      ],
+      [
+       "תָּמִיד",
+       "tamid"
+      ],
+      [
+       "מַעֲשֵׂה",
+       "ma’assé"
+      ],
+      [
+       "בְרֵאשִׁית",
+       "véréchit"
+      ]
+     ],
+     "fr": "Dans sa bonté, il renouvelle chaque jour, sans cesse, l’œuvre de la Création,"
+    },
+    {
+     "w": [
+      [
+       "כָּאָמוּר",
+       "kaamour"
+      ],
+      [
+       "לְעֹשֵׂה",
+       "lé’ossé"
+      ],
+      [
+       "אוֹרִים",
+       "orim"
+      ],
+      [
+       "גְּדֹלִים",
+       "guédolim"
+      ],
+      [
+       "כִּי",
+       "ki"
+      ],
+      [
+       "לְעוֹלָם",
+       "lé’olam"
+      ],
+      [
+       "חַסְדּוֹ",
+       "’hasdo"
+      ]
+     ],
+     "fr": "comme il est dit : « À celui qui fait les grands luminaires, car sa bonté est éternelle. »"
+    },
+    {
+     "w": [
+      [
+       "בָּרוּךְ",
+       "baroukh"
+      ],
+      [
+       "אַתָּה",
+       "ata"
+      ],
+      [
+       "ה׳",
+       "Adonaï"
+      ],
+      [
+       "יוֹצֵר",
+       "yotsèr"
+      ],
+      [
+       "הַמְּאוֹרוֹת",
+       "haméorot"
+      ]
+     ],
+     "fr": "Béni sois-Tu, Éternel, qui formes les luminaires."
+    }
+   ],
+   "words": {
+    "לָאֵל": [
+     "au Dieu",
+     "אֵל · Dieu, force",
+     "Israël, Élohim"
+    ],
+    "בָּרוּךְ": [
+     "béni",
+     "ב־ר־ך · bénir",
+     "berakha (bénédiction)"
+    ],
+    "נְעִימוֹת": [
+     "douces mélodies",
+     "נ־ע־ם · être agréable",
+     "naïm (agréable), Noémie"
+    ],
+    "יִתֵּנוּ": [
+     "ils donnent, ils offrent",
+     "נ־ת־ן · donner",
+     "matana (cadeau), Nathan"
+    ],
+    "לַמֶּלֶךְ": [
+     "au roi",
+     "מ־ל־ך · régner",
+     "malkhout (royaume)"
+    ],
+    "חַי": [
+     "vivant",
+     "ח־י־ה · vivre",
+     "lé’haïm (à la vie)"
+    ],
+    "וְקַיָּם": [
+     "et qui subsiste, éternel",
+     "ק־ו־ם · se lever, tenir debout",
+     "Modé Ani : « mélekh ’haï vékayam »"
+    ],
+    "זְמִירוֹת": [
+     "chants",
+     "ז־מ־ר · chanter",
+     "zamar (chanteur), mizmor (psaume)"
+    ],
+    "וְתִשְׁבָּחוֹת": [
+     "et des louanges",
+     "שׁ־ב־ח · louer",
+     "Yichtaba’h, chéva’h"
+    ],
+    "יַשְׁמִיעוּ": [
+     "ils font entendre",
+     "שׁ־מ־ע · entendre",
+     "Chéma Israël"
+    ],
+    "לְבַדּוֹ": [
+     "lui seul",
+     "בַּד · à part",
+     "lévad (seul)"
+    ],
+    "מָרוֹם": [
+     "élevé",
+     "ר־ו־ם · être haut",
+     "rama (hauteur), térouma"
+    ],
+    "וְקָדוֹשׁ": [
+     "et saint",
+     "ק־ד־שׁ · mettre à part",
+     "Kiddouch, Kaddich, Kédoucha"
+    ],
+    "גְּבוּרוֹת": [
+     "prouesses, actes de force",
+     "ג־ב־ר · être fort",
+     "guibor (héros), Gabriel"
+    ],
+    "חֲדָשׁוֹת": [
+     "des choses nouvelles",
+     "ח־ד־שׁ · renouveler",
+     "’hodech (mois), ’hadachot (les nouvelles)"
+    ],
+    "מִלְחָמוֹת": [
+     "guerres",
+     "ל־ח־ם · combattre",
+     "mil’hama"
+    ],
+    "זוֹרֵעַ": [
+     "il sème",
+     "ז־ר־ע · semer",
+     "zéra (semence, descendance)"
+    ],
+    "צְדָקוֹת": [
+     "actes de justice",
+     "צ־ד־ק · être juste",
+     "tsédaka, tsadik"
+    ],
+    "מַצְמִיחַ": [
+     "il fait germer",
+     "צ־מ־ח · pousser",
+     "tséma’h (plante)"
+    ],
+    "יְשׁוּעוֹת": [
+     "délivrances",
+     "י־שׁ־ע · sauver",
+     "Yéhochoua, Hochana"
+    ],
+    "רְפוּאוֹת": [
+     "guérisons",
+     "ר־פ־א · guérir",
+     "rofé (médecin), réfoua chéléma"
+    ],
+    "נוֹרָא": [
+     "redoutable",
+     "י־ר־א · craindre",
+     "yira (crainte), Yamim Noraïm"
+    ],
+    "תְהִלּוֹת": [
+     "louanges",
+     "ה־ל־ל · louer",
+     "Téhilim (Psaumes), Hallel ; Exode 15:11"
+    ],
+    "הַנִּפְלָאוֹת": [
+     "les merveilles",
+     "פ־ל־א · être étonnant",
+     "pélé (prodige)"
+    ],
+    "הַמְחַדֵּשׁ": [
+     "celui qui renouvelle",
+     "ח־ד־שׁ · renouveler",
+     "’hadach (nouveau)"
+    ],
+    "בְּטוּבוֹ": [
+     "dans sa bonté",
+     "ט־ו־ב · être bon",
+     "tov, mazal tov"
+    ],
+    "תָּמִיד": [
+     "toujours, sans cesse",
+     "—",
+     "nèr tamid (la lampe perpétuelle)"
+    ],
+    "בְרֵאשִׁית": [
+     "le commencement, la Création",
+     "רֹאשׁ · tête",
+     "Béréchit (Genèse), Roch Hachana"
+    ],
+    "אוֹרִים": [
+     "lumières, luminaires",
+     "א־ו־ר · lumière",
+     "or, méorot"
+    ],
+    "חַסְדּוֹ": [
+     "sa bonté",
+     "ח־ס־ד · bonté fidèle",
+     "’hessed, ’hassid"
+    ],
+    "יוֹצֵר": [
+     "celui qui forme",
+     "י־צ־ר · façonner",
+     "yétsira (création), yétser"
+    ],
+    "הַמְּאוֹרוֹת": [
+     "les luminaires",
+     "א־ו־ר · lumière",
+     "ménora, Genèse 1:14"
+    ]
+   },
+   "echo": {
+    "word": "אוֹרִים",
+    "text": "La preuve citée est le Psaume 136:7 :",
+    "he": "לְעֹשֵׂה אוֹרִים גְּדֹלִים כִּי לְעוֹלָם חַסְדּוֹ",
+    "fr": "« À celui qui fait les grands luminaires, car sa bonté est éternelle. »"
+   },
+   "order": [
+    "לָאֵל בָּרוּךְ",
+    "לַמֶּלֶךְ אֵל חַי וְקַיָּם",
+    "זְמִירוֹת יֹאמְרוּ",
+    "כִּי הוּא לְבַדּוֹ",
+    "פּוֹעֵל גְּבוּרוֹת",
+    "בַּעַל מִלְחָמוֹת",
+    "מַצְמִיחַ יְשׁוּעוֹת",
+    "נוֹרָא תְהִלּוֹת",
+    "הַמְחַדֵּשׁ בְּטוּבוֹ",
+    "לְעֹשֵׂה אוֹרִים גְּדֹלִים",
+    "יוֹצֵר הַמְּאוֹרוֹת"
+   ],
+   "orderHint": "Le chant des anges, les huit titres, la Création renouvelée, puis la bénédiction.",
+   "id": "lael-baroukh",
+   "group": "reveil",
+   "image": "illus/prieres/lael-baroukh.jpg",
+   "focus": 50,
+   "songs": [
+    {
+     "style": "Andalou séfarade",
+     "url": "https://podcast.rosenblum.ai/album/chansons/lael-baroukh_andalou.mp3",
+     "source": "elevenlabs"
+    },
+    {
+     "style": "Jazz intime",
+     "url": "https://podcast.rosenblum.ai/album/chansons/lael-baroukh_jazz.mp3",
+     "source": "elevenlabs"
+    },
+    {
+     "style": "Reggae",
+     "url": "https://podcast.rosenblum.ai/album/chansons/lael-baroukh_reggae.mp3",
+     "source": "elevenlabs"
+    },
+    {
+     "style": "Pop rock années 80",
+     "url": "https://podcast.rosenblum.ai/album/chansons/lael-baroukh_poprock.mp3",
      "source": "elevenlabs"
     }
    ]

@@ -568,7 +568,7 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":
 const st = { lang: "fr", tab: "comprendre", tr: true, fr: true, song: 0, lvl: 0, game: null };
 try { st.lang = localStorage.getItem("rs-home-lang") || st.lang; } catch (_) {}
 const L = (fr, en) => st.lang === "en" ? en : fr;
-const GRAD = { "mode-ani": "linear-gradient(135deg,#ff9a5a,#ffcf6e)", "chema": "linear-gradient(135deg,#1f4e8c,#5aa0d8)", "adon-olam": "linear-gradient(135deg,#14213d,#4b5f9e)",
+const GRAD = { "mode-ani": "linear-gradient(135deg,#ff9a5a,#ffcf6e)", "lael-baroukh": "linear-gradient(135deg,#e8a33d,#f6e3a1)", "chema": "linear-gradient(135deg,#1f4e8c,#5aa0d8)", "adon-olam": "linear-gradient(135deg,#14213d,#4b5f9e)",
   "amida": "linear-gradient(135deg,#355e3b,#8cbf88)", "kaddich": "linear-gradient(135deg,#3b3b3b,#7d7468)", "hamotsi": "linear-gradient(135deg,#b7772b,#e9c27a)",
   "chalom-aleikhem": "linear-gradient(135deg,#6a4fb3,#c8a8ff)", "kiddouch": "linear-gradient(135deg,#7a1230,#d0476a)", "lekha-dodi": "linear-gradient(135deg,#3a1d48,#7a3f86)",
   "havdala": "linear-gradient(135deg,#1d1440,#d9822b)", "chehecheyanou": "linear-gradient(135deg,#ff5f6d,#ffc371)" };
