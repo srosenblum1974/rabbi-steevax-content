@@ -1,5 +1,5 @@
 {
- "version": 1796725779,
+ "version": 1797114653,
  "files": {
   "_barmitzva.json": "1e52011ed0aa24ba",
   "_calendar.json": "47acfd13acaa87d2",
@@ -9,6 +9,7 @@
   "_podcast.json": "ba6b4c18f53d3230",
   "_prayers.json": "833547f3080a7956",
   "_sages.json": "377532747cb02012",
+  "_siddour.json": "7e8865a840bf34f7",
   "_themes.json": "9f81ba93c55615f8",
   "_torah.json": "0d5e13caf095ba9a",
   "_values.json": "95d1adccef33633c",
